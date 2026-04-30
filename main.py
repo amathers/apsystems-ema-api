@@ -4,10 +4,10 @@ APsystems OpenAPI Client
 Retrieve solar production data from the APsystems EMA platform.
 
 Usage:
-    python solar_api.py summary
-    python solar_api.py hourly [--date YYYY-MM-DD]
-    python solar_api.py inverters
-    python solar_api.py inverter-energy <inverter_uid> [--date YYYY-MM-DD]
+    python main.py summary
+    python main.py hourly [--date YYYY-MM-DD]
+    python main.py inverters
+    python main.py inverter-energy <inverter_uid> [--date YYYY-MM-DD]
 
 Credentials are loaded from a .env file (see .env.example) or can be
 passed via command-line arguments.
@@ -300,10 +300,10 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=(
             "Examples:\n"
-            "  python solar_api.py summary\n"
-            "  python solar_api.py hourly --date 2026-04-02\n"
-            "  python solar_api.py inverters\n"
-            "  python solar_api.py inverter-energy ABC123 --date 2026-04-02\n"
+            "  python main.py summary\n"
+            "  python main.py hourly --date 2026-04-02\n"
+            "  python main.py inverters\n"
+            "  python main.py inverter-energy ABC123 --date 2026-04-02\n"
             "\n"
             "Credentials:\n"
             "  Copy .env.example to .env and fill in your App ID, App Secret,\n"
